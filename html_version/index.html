@@ -1,0 +1,451 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>مجموعة صالح الرياشي للتجارة والاستثمار</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <!-- Top Bar -->
+    <div class="top-bar">
+        <div class="container">
+            <div class="top-bar-content">
+                <div class="top-bar-contacts">
+                    <a href="tel:+967777123456" class="top-bar-link">
+                        <i class="fas fa-phone"></i>
+                        <span>+967 777 123 456</span>
+                    </a>
+                    <a href="mailto:info@saleh-alrayashi.com" class="top-bar-link">
+                        <i class="fas fa-envelope"></i>
+                        <span>info@saleh-alrayashi.com</span>
+                    </a>
+                </div>
+                <div class="working-hours">
+                    السبت - الخميس: 8:00 صباحاً - 5:00 مساءً
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Header -->
+    <header class="header" id="header">
+        <div class="container">
+            <div class="header-content">
+                <!-- Logo -->
+                <div class="logo" onclick="scrollToSection('home')">
+                    <img src="images/logo.jpg" alt="Logo">
+                    <div class="logo-text">
+                        <h1>مجموعة صالح الرياشي للتجارة والاستثمار</h1>
+                        <p>Saleh Al-Rayashi Trading & Investment Group</p>
+                    </div>
+                </div>
+
+                <!-- Desktop Navigation -->
+                <nav class="desktop-nav">
+                    <a href="#home" onclick="scrollToSection('home')">الرئيسية</a>
+                    <a href="#services" onclick="scrollToSection('services')">خدماتنا</a>
+                    <a href="#about" onclick="scrollToSection('about')">من نحن</a>
+                    <a href="#gallery" onclick="scrollToSection('gallery')">معرض الصور</a>
+                    <a href="#contact" onclick="scrollToSection('contact')">اتصل بنا</a>
+                </nav>
+
+                <!-- CTA Button -->
+                <button class="btn btn-primary desktop-cta" onclick="scrollToSection('contact')">
+                    احصل على عرض
+                </button>
+
+                <!-- Mobile Menu Button -->
+                <button class="mobile-menu-btn" id="mobileMenuBtn">
+                    <i class="fas fa-bars" id="menuIcon"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Menu -->
+        <div class="mobile-menu" id="mobileMenu">
+            <nav>
+                <a href="#home" onclick="scrollToSection('home')">الرئيسية</a>
+                <a href="#services" onclick="scrollToSection('services')">خدماتنا</a>
+                <a href="#about" onclick="scrollToSection('about')">من نحن</a>
+                <a href="#gallery" onclick="scrollToSection('gallery')">معرض الصور</a>
+                <a href="#contact" onclick="scrollToSection('contact')">اتصل بنا</a>
+                <button class="btn btn-primary" onclick="scrollToSection('contact')">احصل على عرض</button>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero" id="home">
+            <div class="hero-bg"></div>
+            <div class="container">
+                <div class="hero-content">
+                    <div class="badge">
+                        <i class="fas fa-check-circle"></i>
+                        <span>الشريك الموثوق في اليمن</span>
+                    </div>
+                    
+                    <h1 class="hero-title">
+                        <span class="text-primary">مجموعة صالح الرياشي للتجارة والاستثمار</span>
+                    </h1>
+                    
+                    <p class="hero-subtitle">
+                        شريكك الموثوق في حلول الطاقة والمعدات الصناعية
+                    </p>
+                    
+                    <p class="hero-description">
+                        نحن مجموعة رائدة في اليمن متخصصة في توفير حلول الطاقة المتجددة والمعدات الزراعية والصناعية. نفخر بتقديم منتجات عالية الجودة وخدمات متميزة لعملائنا.
+                    </p>
+                    
+                    <div class="hero-buttons">
+                        <button class="btn btn-primary btn-lg" onclick="scrollToSection('services')">
+                            استكشف خدماتنا
+                            <i class="fas fa-arrow-left"></i>
+                        </button>
+                        <button class="btn btn-outline btn-lg" onclick="scrollToSection('contact')">
+                            تواصل معنا
+                        </button>
+                    </div>
+                    
+                    <div class="features-grid">
+                        <div class="feature-card">
+                            <span class="check">✓</span>
+                            <span>منتجات عالية الجودة</span>
+                        </div>
+                        <div class="feature-card">
+                            <span class="check">✓</span>
+                            <span>أسعار تنافسية</span>
+                        </div>
+                        <div class="feature-card">
+                            <span class="check">✓</span>
+                            <span>دعم فني متواصل</span>
+                        </div>
+                        <div class="feature-card">
+                            <span class="check">✓</span>
+                            <span>توصيل لجميع المحافظات</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services Section -->
+        <section class="services" id="services">
+            <div class="container">
+                <div class="section-header">
+                    <h2>خدماتنا ومنتجاتنا</h2>
+                    <p>نقدم مجموعة شاملة من المنتجات والخدمات في مجالات الطاقة والمعدات الصناعية والزراعية</p>
+                </div>
+                
+                <div class="services-grid" id="servicesGrid">
+                    <!-- Services will be loaded by JavaScript -->
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section class="about" id="about">
+            <div class="container">
+                <!-- Stats -->
+                <div class="stats-grid">
+                    <div class="stat-card">
+                        <div class="stat-number">15+</div>
+                        <div class="stat-label">سنوات من الخبرة</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-number">500+</div>
+                        <div class="stat-label">عميل راضٍ</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-number">1000+</div>
+                        <div class="stat-label">مشروع منجز</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-number">50+</div>
+                        <div class="stat-label">منتج متنوع</div>
+                    </div>
+                </div>
+
+                <!-- About Content -->
+                <div class="about-content">
+                    <div class="about-text">
+                        <h2>من نحن؟</h2>
+                        <p>
+                            مجموعة صالح الرياشي للتجارة والاستثمار هي شركة رائدة في اليمن، متخصصة في توفير حلول متكاملة في مجالات الطاقة المتجددة والمعدات الصناعية والزراعية.
+                        </p>
+                        <p>
+                            نفخر بخبرتنا الممتدة لأكثر من 15 عاماً في خدمة السوق اليمني، حيث نلتزم بتقديم أفضل المنتجات والخدمات لعملائنا، مع التركيز على الجودة العالية والأسعار التنافسية.
+                        </p>
+                        <p>
+                            رؤيتنا هي أن نكون الخيار الأول للشركات والأفراد الباحثين عن حلول مبتكرة وموثوقة في مجالات الطاقة والمعدات، مع المساهمة في التنمية المستدامة في اليمن.
+                        </p>
+                    </div>
+                    
+                    <div class="about-images">
+                        <img src="images/IMG-20251205-WA0006.jpg" alt="عن الشركة">
+                        <img src="images/IMG-20251205-WA0002.jpg" alt="منتجاتنا" class="mt-8">
+                    </div>
+                </div>
+
+                <!-- Why Choose Us -->
+                <div class="why-choose">
+                    <h3>لماذا تختارنا؟</h3>
+                    <div class="features-grid-why">
+                        <div class="feature-card-why">
+                            <div class="feature-icon">
+                                <i class="fas fa-award"></i>
+                            </div>
+                            <h4>جودة عالية</h4>
+                            <p>منتجات ومعدات من أفضل الماركات العالمية</p>
+                        </div>
+                        <div class="feature-card-why">
+                            <div class="feature-icon">
+                                <i class="fas fa-chart-line"></i>
+                            </div>
+                            <h4>أسعار تنافسية</h4>
+                            <p>أفضل الأسعار في السوق اليمني</p>
+                        </div>
+                        <div class="feature-card-why">
+                            <div class="feature-icon">
+                                <i class="fas fa-shield-alt"></i>
+                            </div>
+                            <h4>دعم فني</h4>
+                            <p>فريق متخصص لتقديم الدعم والصيانة</p>
+                        </div>
+                        <div class="feature-card-why">
+                            <div class="feature-icon">
+                                <i class="fas fa-users"></i>
+                            </div>
+                            <h4>توصيل سريع</h4>
+                            <p>خدمة توصيل لجميع المحافظات</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Gallery Section -->
+        <section class="gallery" id="gallery">
+            <div class="container">
+                <div class="section-header">
+                    <h2>معرض الصور</h2>
+                    <p>استعرض مجموعة من منتجاتنا ومعداتنا المتنوعة</p>
+                </div>
+                
+                <div class="gallery-filters" id="galleryFilters">
+                    <!-- Filters will be loaded by JavaScript -->
+                </div>
+                
+                <div class="gallery-grid" id="galleryGrid">
+                    <!-- Gallery items will be loaded by JavaScript -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section class="contact" id="contact">
+            <div class="container">
+                <div class="section-header">
+                    <h2>اتصل بنا</h2>
+                    <p>نحن هنا للإجابة على جميع استفساراتك وتقديم الدعم اللازم</p>
+                </div>
+                
+                <div class="contact-content">
+                    <!-- Contact Info -->
+                    <div class="contact-info">
+                        <h3>معلومات التواصل</h3>
+                        
+                        <div class="contact-cards">
+                            <div class="contact-card">
+                                <div class="contact-icon">
+                                    <i class="fas fa-phone"></i>
+                                </div>
+                                <div>
+                                    <h4>رقم الهاتف</h4>
+                                    <a href="tel:+967777123456">+967 777 123 456</a>
+                                </div>
+                            </div>
+                            
+                            <div class="contact-card">
+                                <div class="contact-icon">
+                                    <i class="fas fa-envelope"></i>
+                                </div>
+                                <div>
+                                    <h4>البريد الإلكتروني</h4>
+                                    <a href="mailto:info@saleh-alrayashi.com">info@saleh-alrayashi.com</a>
+                                </div>
+                            </div>
+                            
+                            <div class="contact-card">
+                                <div class="contact-icon">
+                                    <i class="fas fa-map-marker-alt"></i>
+                                </div>
+                                <div>
+                                    <h4>العنوان</h4>
+                                    <p>صنعاء، الجمهورية اليمنية</p>
+                                </div>
+                            </div>
+                            
+                            <div class="contact-card">
+                                <div class="contact-icon">
+                                    <i class="fas fa-clock"></i>
+                                </div>
+                                <div>
+                                    <h4>ساعات العمل</h4>
+                                    <p>السبت - الخميس: 8:00 صباحاً - 5:00 مساءً</p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <a href="https://wa.me/967777123456" target="_blank" class="btn btn-whatsapp">
+                            <i class="fab fa-whatsapp"></i>
+                            تواصل عبر واتساب
+                        </a>
+                    </div>
+                    
+                    <!-- Contact Form -->
+                    <div class="contact-form-wrapper">
+                        <div class="form-card">
+                            <h3>أرسل رسالة</h3>
+                            <form id="contactForm" class="contact-form">
+                                <div class="form-group">
+                                    <label>الاسم *</label>
+                                    <input type="text" name="name" required placeholder="أدخل اسمك">
+                                </div>
+                                
+                                <div class="form-group">
+                                    <label>البريد الإلكتروني *</label>
+                                    <input type="email" name="email" required placeholder="example@email.com">
+                                </div>
+                                
+                                <div class="form-group">
+                                    <label>رقم الهاتف *</label>
+                                    <input type="tel" name="phone" required placeholder="+967 xxx xxx xxx">
+                                </div>
+                                
+                                <div class="form-group">
+                                    <label>الرسالة *</label>
+                                    <textarea name="message" required rows="5" placeholder="اكتب رسالتك هنا..."></textarea>
+                                </div>
+                                
+                                <button type="submit" class="btn btn-primary btn-block">
+                                    <i class="fas fa-paper-plane"></i>
+                                    إرسال الرسالة
+                                </button>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <!-- Company Info -->
+                <div class="footer-column">
+                    <div class="footer-logo">
+                        <img src="images/logo.jpg" alt="Logo">
+                        <h3>مجموعة صالح الرياشي للتجارة والاستثمار</h3>
+                    </div>
+                    <p>شريكك الموثوق في حلول الطاقة والمعدات الصناعية</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+                
+                <!-- Quick Links -->
+                <div class="footer-column">
+                    <h4>روابط سريعة</h4>
+                    <ul>
+                        <li><a href="#home" onclick="scrollToSection('home')">الرئيسية</a></li>
+                        <li><a href="#services" onclick="scrollToSection('services')">خدماتنا</a></li>
+                        <li><a href="#about" onclick="scrollToSection('about')">من نحن</a></li>
+                        <li><a href="#gallery" onclick="scrollToSection('gallery')">معرض الصور</a></li>
+                        <li><a href="#contact" onclick="scrollToSection('contact')">اتصل بنا</a></li>
+                    </ul>
+                </div>
+                
+                <!-- Services -->
+                <div class="footer-column">
+                    <h4>خدماتنا</h4>
+                    <ul>
+                        <li>منظومة الطاقة المتجددة</li>
+                        <li>المولدات الكهربائية</li>
+                        <li>المعدات الزراعية</li>
+                        <li>المعدات الصناعية والنفطية</li>
+                        <li>المبيدات والأسمدة</li>
+                    </ul>
+                </div>
+                
+                <!-- Contact Info -->
+                <div class="footer-column">
+                    <h4>معلومات التواصل</h4>
+                    <ul class="contact-list">
+                        <li>
+                            <i class="fas fa-phone"></i>
+                            <a href="tel:+967777123456">+967 777 123 456</a>
+                        </li>
+                        <li>
+                            <i class="fas fa-envelope"></i>
+                            <a href="mailto:info@saleh-alrayashi.com">info@saleh-alrayashi.com</a>
+                        </li>
+                        <li>
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>صنعاء، الجمهورية اليمنية</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            
+            <!-- Bottom Bar -->
+            <div class="footer-bottom">
+                <p>&copy; 2024 مجموعة صالح الرياشي للتجارة والاستثمار. جميع الحقوق محفوظة.</p>
+                <div class="footer-links">
+                    <a href="#">سياسة الخصوصية</a>
+                    <a href="#">شروط الاستخدام</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Lightbox Modal -->
+    <div class="lightbox" id="lightbox">
+        <button class="lightbox-close" onclick="closeLightbox()">
+            <i class="fas fa-times"></i>
+        </button>
+        <div class="lightbox-content">
+            <img src="" alt="" id="lightboxImage">
+            <div class="lightbox-info">
+                <p id="lightboxTitle"></p>
+                <span id="lightboxCategory"></span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Toast Notification -->
+    <div class="toast" id="toast">
+        <i class="fas fa-check-circle"></i>
+        <span id="toastMessage"></span>
+    </div>
+
+    <!-- Custom JavaScript -->
+    <script src="js/script.js"></script>
+</body>
+</html>
